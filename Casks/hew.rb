@@ -3,8 +3,8 @@
 # .github/workflows/packaging.yml into the hew3d/homebrew-tap repository (see
 # packaging/README.md).
 cask "hew" do
-  version "1.5.0"
-  sha256 "412e6a39862d5fb375c426bbc8b8e94d25a6607d52d6b6833a3c83dbf300bd4f"
+  version "1.5.1"
+  sha256 "96eb52e303093e4679bfedacb2505d6437332a1ae6626949b0472c7102318177"
 
   url "https://github.com/hew3d/hew/releases/download/v#{version}/Hew_#{version}_universal.dmg"
   name "Hew"
